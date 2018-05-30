@@ -66,19 +66,19 @@ If you just run R (either the installed one or the one with dyntracer) you only 
 To get all, you have to set the `R_LIBS` variable:
 
 ```sh
-R_LIBS="/mnt/nvme0/R/x86_64-pc-linux-gnu-library/3.4:/usr/local/lib/R/site-library:/usr/lib/R/site-library:/usr/lib/R/library" R
+R_LIBS="/mnt/nvme0/R/x86_64-pc-linux-gnu-library/3.5:/usr/local/lib/R/site-library:/usr/lib/R/site-library:/usr/lib/R/library" R
 ```
 
 which gives the rest:
 
 ```R
 > .libPaths()
-[1] "/mnt/nvme0/R/x86_64-pc-linux-gnu-library/3.4"
+[1] "/mnt/nvme0/R/x86_64-pc-linux-gnu-library/3.5"
 [2] "/usr/local/lib/R/site-library"
 [3] "/usr/lib/R/site-library"
 [4] "/usr/lib/R/library"
 > dim(installed.packages())
-[1] 10936    16
+[1] 10955    16
 ```
 
 _Note: Eventually we shall move to docker, but not yet._
